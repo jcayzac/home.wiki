@@ -1,0 +1,1 @@
+[Housing Industry Executive News](https://www.housenews.jp/category/executive)
