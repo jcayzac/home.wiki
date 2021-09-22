@@ -1,0 +1,1 @@
+[Taxes for land](https://www.mlit.go.jp/en/totikensangyo/totikensangyo_fr5_000025.html)
