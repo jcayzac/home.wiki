@@ -1,1 +1,3 @@
-- [Pamphlet](https://docs.google.com/presentation/d/1rJXRoElRqqFV23ztnJ-Dlt283VDurFfvHciSvkmKKkk/edit?usp=sharing)
+## Pamphlet
+
+[Click Here](https://izumi.page.link/concept)
